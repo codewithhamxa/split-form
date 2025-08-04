@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SHAY Photography Booking</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="form-wrapper">
+        <!-- Left side: Image or Quote -->
+        <div class="form-left">
+            <h1>📸 SHAY Photography</h1>
+            <p>"Let’s create something timeless together."</p>
+        </div>
+
+        <!-- Right side: Form questions -->
+        <div class="form-right">
+            <form id="typeform-style">
+                <div class="question active">
+                    <label>What's your full name?</label>
+                    <input type="text" name="fullName" required />
+                    <button type="button" class="next-btn">Next</button>
+                </div>
+
+                <div class="question">
+                    <label>Your partner’s name (optional)</label>
+                    <input type="text" name="partnerName" />
+                    <button type="button" class="next-btn">Next</button>
+                </div>
+
+                <div class="question">
+                    <label>Email address</label>
+                    <input type="email" name="email" required />
+                    <button type="button" class="next-btn">Next</button>
+                </div>
+                <div class="question">
+                    <label>Phone Number</label>
+                    <input type="tel" name="tel" required />
+                    <button type="button" class="next-btn">Next</button>
+                </div>
+                <!-- Event Date -->
+                <div class="question">
+                    <label>What is your event date?</label>
+                    <input type="date" name="eventDate" required />
+                    <button type="button" class="next-btn">Next</button>
+                </div>
+
+                <!-- Event Type -->
+                <div class="question">
+                    <label>What type of event is it?</label>
+                    <select name="eventType" required class="dark-select">
+                        <option value="">Select Type of Event</option>
+                        <option>Wedding</option>
+                        <option>Micro Wedding</option>
+                        <option>Elopement</option>
+                        <option>Civil Ceremony</option>
+                        <option>Engagement Session</option>
+                        <option>Maternity Shoot</option>
+                        <option>Sweet 16 / Quinceañera</option>
+                        <option>Bar/Bat Mitzvah</option>
+                        <option>Corporate Event</option>
+                        <option>Other</option>
+                    </select>
+
+                    <button type="button" class="next-btn">Next</button>
+                </div>
+
+                <!-- Event Location -->
+                <div class="question">
+                    <label>Where is the event taking place?</label>
+                    <input type="text" name="location" placeholder="Event Location(s)" required />
+                    <button type="button" class="next-btn">Next</button>
+                </div>
+
+                <!-- Getting Ready Location -->
+                <div class="question">
+                    <label>Where will you be getting ready? (if different)</label>
+                    <input type="text" name="gettingReady" placeholder="Getting Ready Location" />
+                    <button type="button" class="next-btn">Next</button>
+                </div>
+
+                <!-- Guest Count -->
+                <div class="question">
+                    <label>Estimated guest count?</label>
+                    <input type="text" name="guestCount" placeholder="Approximate Number of Guests" />
+                    <button type="button" class="next-btn">Next</button>
+                </div>
+
+                <!-- 📸 Coverage -->
+                <div class="question">
+                    <label>What photography coverage do you need?</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="coverage" value="Ceremony only" /> Ceremony only</label>
+                        <label><input type="radio" name="coverage" value="Ceremony & reception" /> Ceremony &
+                            reception</label>
+                        <label><input type="radio" name="coverage" value="Full day" /> Full day</label>
+                        <label><input type="radio" name="coverage" value="Few hours only" /> Few hours only</label>
+                        <label><input type="radio" name="coverage" value="Not sure yet" /> Not sure yet</label>
+                    </div>
+                    <button type="button" class="next-btn">Next</button>
+                </div>
+
+                <!-- 📦 Add-Ons -->
+                <div class="question">
+                    <label>Add-ons you're interested in:</label>
+                    <div class="checkbox-group">
+                        <label><input type="checkbox" name="addons" value="Engagement session" /> Engagement or couple’s
+                            session</label>
+                        <label><input type="checkbox" name="addons" value="Second photographer" /> Second
+                            photographer</label>
+                        <label><input type="checkbox" name="addons" value="Bridal portraits" /> Bridal portraits</label>
+                        <label><input type="checkbox" name="addons" value="Prints or albums" /> Prints or albums</label>
+                        <label><input type="checkbox" name="addons" value="Videography services" /> Videography
+                            services</label>
+                        <label><input type="checkbox" name="addons" value="Other" /> Other</label>
+                    </div>
+                    <button type="button" class="next-btn">Next</button>
+                </div>
+
+                <!-- 🎨 Style -->
+                <div class="question">
+                    <label>Preferred photography style:</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="style" value="Candid" /> Candid/documentary</label>
+                        <label><input type="radio" name="style" value="Editorial" /> Editorial/posed</label>
+                        <label><input type="radio" name="style" value="Mix" /> A mix of both</label>
+                        <label><input type="radio" name="style" value="Not sure" /> Not sure yet</label>
+                    </div>
+                    <button type="button" class="next-btn">Next</button>
+                </div>
+                <div class="question">
+                    <textarea name="keyMoments" placeholder="Key Moments You Want Captured"></textarea>
+                    <button type="button" class="next-btn">Next</button>
+                </div>
+                <div class="question">
+                    <textarea name="mindful" placeholder="Anything to Avoid or Be Mindful Of?"></textarea>
+                    <button type="button" class="next-btn">Next</button>
+                </div>
+                <div class="question">
+                    <input type="text" name="referral" placeholder="How Did You Hear About SHAY Photography?" />
+                    <button type="button" class="next-btn">Next</button>
+                </div>
+                <div class="question">
+                    <input type="text" name="budget" placeholder="Budget Range (Optional)" />
+                    <button type="button" class="next-btn">Next</button>
+                </div>
+                <div class="question">
+                    <textarea name="notes" placeholder="Any Other Notes or Vision You’d Like to Share?"></textarea>
+                    <button type="button" class="next-btn">Next</button>
+                </div>
+
+                <div class="question">
+                    <p class="booking-note">
+                        <strong>Booking Note:</strong> To officially book the date, a retainer is required. We accept
+                        Zelle, Apple Pay, Venmo, Cash App, credit/debit, or PayPal. Once the retainer is sent, please
+                        text <strong>513-417-7892</strong> with:<br /><br />
+                        - Your names<br />
+                        - Event date<br />
+                        - Package or session selected<br /><br />
+                        That message will officially lock in your date.
+                    </p>
+                    <button type="submit">Submit</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
